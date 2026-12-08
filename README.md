@@ -119,7 +119,8 @@ and successfully implemented using Verilog HDL.
 
 ## OUTPUT
 
-<img width="1602" height="809" alt="image" src="https://github.com/user-attachments/assets/65ab7625-cb86-4c2f-a94b-0db2466d4f58" />
+<img width="1566" height="842" alt="image" src="https://github.com/user-attachments/assets/e9360186-6722-4665-8c41-9605bd97073f" />
+
 
 
 
