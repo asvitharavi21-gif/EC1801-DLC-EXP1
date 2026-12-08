@@ -119,7 +119,8 @@ and successfully implemented using Verilog HDL.
 
 ## OUTPUT
 
-<img width="1600" height="900" alt="DE exp 1" src="https://github.com/user-attachments/assets/945fae58-ddae-40c3-bf54-9a089185530e" />
+<img width="1602" height="809" alt="image" src="https://github.com/user-attachments/assets/65ab7625-cb86-4c2f-a94b-0db2466d4f58" />
+
 
 
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis.
